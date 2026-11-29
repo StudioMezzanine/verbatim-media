@@ -1,0 +1,45 @@
+{
+  "post_id": "20261204-07",
+  "date": "2026-12-04",
+  "time": "18:00",
+  "timezone": "Europe/London",
+  "platform": "Instagram + Threads",
+  "word": "vacuous",
+  "part_of_speech": "adjective",
+  "pronunciation": "",
+  "definition": "Empty or lacking thought, meaning, or expression.",
+  "book": "The Adventures of Sherlock Holmes",
+  "author": "Arthur Conan Doyle",
+  "year": "1892",
+  "quote": "Again a startled look came over the somewhat vacuous face of Miss Mary Sutherland.",
+  "quote_source": "Project Gutenberg #1661, about 18% through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "instagram": {
+    "media": [
+      "slide1.jpg",
+      "slide2.jpg",
+      "slide3.jpg",
+      "slide4.jpg",
+      "slide5.jpg",
+      "slide6.jpg",
+      "slide7.jpg"
+    ],
+    "text": "5 words you’ll meet in The Adventures of Sherlock Holmes. How many do you know? #bookstagram #vocabulary #adventuresofsherlockholmes",
+    "alt": "5 words you’ll meet in The Adventures of Sherlock Holmes, over an illustrated scene",
+    "type": "POST"
+  },
+  "threads": {
+    "media": [
+      "slide1.jpg",
+      "slide2.jpg",
+      "slide3.jpg",
+      "slide4.jpg",
+      "slide5.jpg",
+      "slide6.jpg",
+      "slide7.jpg"
+    ],
+    "text": "5 words you’ll meet in The Adventures of Sherlock Holmes. How many do you know?",
+    "alt": "5 words you’ll meet in The Adventures of Sherlock Holmes, over an illustrated scene"
+  }
+}

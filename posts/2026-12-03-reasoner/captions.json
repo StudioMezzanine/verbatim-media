@@ -1,0 +1,45 @@
+{
+  "post_id": "20261203-07",
+  "date": "2026-12-03",
+  "time": "18:00",
+  "timezone": "Europe/London",
+  "platform": "Instagram + Threads",
+  "word": "reasoner",
+  "part_of_speech": "noun",
+  "pronunciation": "",
+  "definition": "A person who reaches conclusions through careful and logical thinking.",
+  "book": "The Sign of the Four",
+  "author": "Arthur Conan Doyle",
+  "year": "1890",
+  "quote": "I had never known him to be wrong; and yet the keenest reasoner may occasionally be deceived.",
+  "quote_source": "Project Gutenberg #2097, about 61% through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "instagram": {
+    "media": [
+      "slide1.jpg",
+      "slide2.jpg",
+      "slide3.jpg",
+      "slide4.jpg",
+      "slide5.jpg",
+      "slide6.jpg",
+      "slide7.jpg",
+      "slide8.jpg"
+    ],
+    "text": "Can you finish these 3 lines from The Sign of the Four? Answer before you swipe. #bookstagram #vocabulary #thesignofthefour",
+    "type": "POST"
+  },
+  "threads": {
+    "media": [
+      "slide1.jpg",
+      "slide2.jpg",
+      "slide3.jpg",
+      "slide4.jpg",
+      "slide5.jpg",
+      "slide6.jpg",
+      "slide7.jpg",
+      "slide8.jpg"
+    ],
+    "text": "Can you finish these 3 lines from The Sign of the Four? Answer before you swipe."
+  }
+}

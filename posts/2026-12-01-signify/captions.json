@@ -1,0 +1,45 @@
+{
+  "post_id": "20261201-07",
+  "date": "2026-12-01",
+  "time": "18:00",
+  "timezone": "Europe/London",
+  "platform": "Instagram + Threads",
+  "word": "signify",
+  "part_of_speech": "verb",
+  "pronunciation": "",
+  "definition": "Have useful meaning or importance in this situation.",
+  "book": "Alice's Adventures in Wonderland",
+  "author": "Lewis Carroll",
+  "year": "1865",
+  "quote": "However, the Multiplication Table doesn’t signify: let’s try Geography.",
+  "quote_source": "Project Gutenberg #11, about 11% through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "instagram": {
+    "media": [
+      "slide1.jpg",
+      "slide2.jpg",
+      "slide3.jpg",
+      "slide4.jpg",
+      "slide5.jpg",
+      "slide6.jpg",
+      "slide7.jpg",
+      "slide8.jpg"
+    ],
+    "text": "One word, one line. Which classic is it from? Comment your 3 guesses before you swipe. #bookstagram #vocabulary #guessthebook",
+    "type": "POST"
+  },
+  "threads": {
+    "media": [
+      "slide1.jpg",
+      "slide2.jpg",
+      "slide3.jpg",
+      "slide4.jpg",
+      "slide5.jpg",
+      "slide6.jpg",
+      "slide7.jpg",
+      "slide8.jpg"
+    ],
+    "text": "One word, one line. Which classic is it from? Comment your 3 guesses before you swipe."
+  }
+}
