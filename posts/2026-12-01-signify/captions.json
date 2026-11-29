@@ -22,11 +22,10 @@
       "slide3.jpg",
       "slide4.jpg",
       "slide5.jpg",
-      "slide6.jpg",
-      "slide7.jpg",
-      "slide8.jpg"
+      "slide6.jpg"
     ],
-    "text": "#bookstagram #vocabulary #guessthebook",
+    "text": "#bookstagram #vocabulary #janeeyre",
+    "alt": "4 words you’ll meet in Jane Eyre, over an illustrated scene",
     "type": "POST"
   },
   "threads": {
@@ -36,10 +35,9 @@
       "slide3.jpg",
       "slide4.jpg",
       "slide5.jpg",
-      "slide6.jpg",
-      "slide7.jpg",
-      "slide8.jpg"
+      "slide6.jpg"
     ],
-    "text": "#books #vocabulary #guessthebook"
+    "text": "#books #vocabulary #janeeyre",
+    "alt": "4 words you’ll meet in Jane Eyre, over an illustrated scene"
   }
 }

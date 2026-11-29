@@ -17,10 +17,17 @@
   "app_link": "https://apps.apple.com/app/id6769495422",
   "instagram": {
     "media": [
-      "set.mp4"
+      "slide1.jpg",
+      "slide2.jpg",
+      "slide3.jpg",
+      "slide4.jpg",
+      "slide5.jpg",
+      "slide6.jpg",
+      "slide7.jpg"
     ],
     "text": "#bookstagram #vocabulary #greatexpectations",
-    "type": "REEL"
+    "alt": "Gave up on Great Expectations? These 5 words were the hard part, over an illustrated scene",
+    "type": "POST"
   },
   "threads": {
     "media": [
@@ -33,6 +40,6 @@
       "slide7.jpg"
     ],
     "text": "#books #vocabulary #greatexpectations",
-    "alt": "Define all 5 and you’ve read more Dickens than most, over an illustrated scene"
+    "alt": "Gave up on Great Expectations? These 5 words were the hard part, over an illustrated scene"
   }
 }

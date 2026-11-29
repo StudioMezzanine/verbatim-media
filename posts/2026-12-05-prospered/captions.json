@@ -17,10 +17,17 @@
   "app_link": "https://apps.apple.com/app/id6769495422",
   "instagram": {
     "media": [
-      "set.mp4"
+      "slide1.jpg",
+      "slide2.jpg",
+      "slide3.jpg",
+      "slide4.jpg",
+      "slide5.jpg",
+      "slide6.jpg",
+      "slide7.jpg"
     ],
     "text": "#bookstagram #vocabulary #littlewomen",
-    "type": "REEL"
+    "alt": "Read Little Women as a child? Here are 5 words you skipped, over an illustrated scene",
+    "type": "POST"
   },
   "threads": {
     "media": [
@@ -33,6 +40,6 @@
       "slide7.jpg"
     ],
     "text": "#books #vocabulary #littlewomen",
-    "alt": "5 words you’ll meet in Little Women, over an illustrated scene"
+    "alt": "Read Little Women as a child? Here are 5 words you skipped, over an illustrated scene"
   }
 }

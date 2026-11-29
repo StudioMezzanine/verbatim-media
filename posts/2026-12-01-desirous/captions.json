@@ -17,10 +17,17 @@
   "app_link": "https://apps.apple.com/app/id6769495422",
   "instagram": {
     "media": [
-      "set.mp4"
+      "slide1.jpg",
+      "slide2.jpg",
+      "slide3.jpg",
+      "slide4.jpg",
+      "slide5.jpg",
+      "slide6.jpg",
+      "slide7.jpg"
     ],
     "text": "#bookstagram #vocabulary #importanceofbeingearnest",
-    "type": "REEL"
+    "alt": "Wilde is funnier when you know every word, over an illustrated scene",
+    "type": "POST"
   },
   "threads": {
     "media": [
@@ -33,6 +40,6 @@
       "slide7.jpg"
     ],
     "text": "#books #vocabulary #importanceofbeingearnest",
-    "alt": "5 words you’ll meet in The Importance of Being Earnest, over an illustrated scene"
+    "alt": "Wilde is funnier when you know every word, over an illustrated scene"
   }
 }
