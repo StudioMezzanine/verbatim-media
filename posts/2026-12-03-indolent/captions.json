@@ -1,9 +1,9 @@
 {
-  "post_id": "20261203-04",
+  "post_id": "20261203-11",
   "date": "2026-12-03",
-  "time": "13:00",
+  "time": "20:00",
   "timezone": "Europe/London",
-  "platform": "YouTube Shorts",
+  "platform": "TikTok + Instagram Reels",
   "word": "indolent",
   "part_of_speech": "adjective",
   "pronunciation": "",
@@ -15,25 +15,18 @@
   "quote_source": "Project Gutenberg #35, about 50% through",
   "example_sentence": "",
   "app_link": "https://apps.apple.com/app/id6769495422",
-  "youtube": {
+  "tiktok": {
     "media": [
-      "set.mp4"
+      "story.mp4"
     ],
-    "text": "#shorts #vocabulary #thetimemachine",
-    "type": "short",
-    "title": "5 words you’ll meet in The Time Machine #shorts",
-    "tags": [
-      "indolent",
-      "dazzled",
-      "whimper",
-      "camphor",
-      "steadfastly",
-      "the time machine",
-      "h. g. wells",
-      "vocabulary",
-      "classic literature"
+    "text": "#booktok #wordoftheday #learnwithtiktok",
+    "title": "#vocabulary"
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
     ],
-    "category": "EDUCATION",
-    "madeForKids": false
+    "text": "#bookstagram #vocabulary #wordoftheday",
+    "type": "REEL"
   }
 }
