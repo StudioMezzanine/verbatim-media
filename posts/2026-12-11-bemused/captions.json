@@ -1,0 +1,49 @@
+{
+  "post_id": "20261211-11",
+  "date": "2026-12-11",
+  "time": "20:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "bemused",
+  "part_of_speech": "adjective",
+  "pronunciation": "",
+  "definition": "Confused and unable to understand what is happening.",
+  "book": "The Hound of the Baskervilles",
+  "author": "Arthur Conan Doyle",
+  "year": "1902",
+  "quote": "But anon their bemused wits awoke to the nature of the deed which was like to be done upon the moorlands.",
+  "quote_source": "Project Gutenberg #2852, about 6% through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "#vocabulary"
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "Bemused doesn't mean what you think #shorts",
+    "tags": [
+      "bemused",
+      "vocabulary",
+      "the hound of the baskervilles",
+      "arthur conan doyle",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

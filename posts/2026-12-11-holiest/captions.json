@@ -14,5 +14,17 @@
   "quote": "The judge said it was the holiest time on record, or something like that.",
   "quote_source": "Project Gutenberg #76, about 9% through",
   "example_sentence": "",
-  "app_link": "https://apps.apple.com/app/id6769495422"
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "threads": {
+    "media": [
+      "slide1.jpg",
+      "slide2.jpg",
+      "slide3.jpg",
+      "slide4.jpg",
+      "slide5.jpg",
+      "slide6.jpg"
+    ],
+    "text": "#vocabulary #wordoftheday #books #adventuresofhuckleberryfinn",
+    "alt": "Verbatim: 4 words you’ll meet in Adventures of Huckleberry Finn."
+  }
 }

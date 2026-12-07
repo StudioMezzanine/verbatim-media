@@ -1,0 +1,49 @@
+{
+  "post_id": "20261211-03",
+  "date": "2026-12-11",
+  "time": "12:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "wistful",
+  "part_of_speech": "adjective",
+  "pronunciation": "",
+  "definition": "Longing sadly for something distant, lost, or unlikely to return.",
+  "book": "Gulliver's Travels into Several Remote Nations of the World",
+  "author": "Jonathan Swift",
+  "year": "1726",
+  "quote": "I ordered him to set me down, and lifting up one of my sashes, cast many a wistful melancholy look towards the sea.",
+  "quote_source": "Project Gutenberg #829, about 46% through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "#vocabulary"
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "Wistful doesn't mean what you think #shorts",
+    "tags": [
+      "wistful",
+      "vocabulary",
+      "gulliver's travels into several remote nations of the world",
+      "jonathan swift",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

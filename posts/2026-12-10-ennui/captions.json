@@ -1,0 +1,49 @@
+{
+  "post_id": "20261210-03",
+  "date": "2026-12-10",
+  "time": "12:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "ennui",
+  "part_of_speech": "noun",
+  "pronunciation": "",
+  "definition": "A weary feeling of boredom and dissatisfaction with life or what is happening.",
+  "book": "The Adventures of Sherlock Holmes",
+  "author": "Arthur Conan Doyle",
+  "year": "1892",
+  "quote": "“It saved me from ennui,” he answered, yawning.",
+  "quote_source": "Project Gutenberg #1661, about 17% through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "#vocabulary"
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "Ennui doesn't mean what you think #shorts",
+    "tags": [
+      "ennui",
+      "vocabulary",
+      "the adventures of sherlock holmes",
+      "arthur conan doyle",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

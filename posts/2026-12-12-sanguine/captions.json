@@ -1,0 +1,49 @@
+{
+  "post_id": "20261212-03",
+  "date": "2026-12-12",
+  "time": "12:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "sanguine",
+  "part_of_speech": "adjective",
+  "pronunciation": "",
+  "definition": "Optimistic that a desired outcome will happen.",
+  "book": "The Memoirs of Sherlock Holmes",
+  "author": "Arthur Conan Doyle",
+  "year": "1893",
+  "quote": "Mr. Then, of course, she might give us very important information, but I was not sanguine that she would.",
+  "quote_source": "Project Gutenberg #834, about 16% through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "#vocabulary"
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "Sanguine doesn't mean what you think #shorts",
+    "tags": [
+      "sanguine",
+      "vocabulary",
+      "the memoirs of sherlock holmes",
+      "arthur conan doyle",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}
