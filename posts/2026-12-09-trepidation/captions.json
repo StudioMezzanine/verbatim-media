@@ -1,0 +1,49 @@
+{
+  "post_id": "20261209-11",
+  "date": "2026-12-09",
+  "time": "20:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "trepidation",
+  "part_of_speech": "noun",
+  "pronunciation": "",
+  "definition": "A strong feeling of fear and nervous uncertainty.",
+  "book": "Crime and Punishment",
+  "author": "Fyodor Dostoyevsky",
+  "year": "1866",
+  "quote": "When he reached the turning into the street, in an agony of trepidation he looked down it.",
+  "quote_source": "Project Gutenberg #2554, about 18% through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "#vocabulary"
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "Trepidation doesn't mean what you think #shorts",
+    "tags": [
+      "trepidation",
+      "vocabulary",
+      "crime and punishment",
+      "fyodor dostoyevsky",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

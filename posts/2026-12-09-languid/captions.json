@@ -1,0 +1,49 @@
+{
+  "post_id": "20261209-03",
+  "date": "2026-12-09",
+  "time": "12:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "languid",
+  "part_of_speech": "adjective",
+  "pronunciation": "",
+  "definition": "Moving or speaking slowly, with little energy or force.",
+  "book": "The Picture of Dorian Gray",
+  "author": "Oscar Wilde",
+  "year": "1890",
+  "quote": "There was something in his low languid voice that was absolutely fascinating.",
+  "quote_source": "Project Gutenberg #174, about 10% through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "#vocabulary"
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "Languid doesn't mean what you think #shorts",
+    "tags": [
+      "languid",
+      "vocabulary",
+      "the picture of dorian gray",
+      "oscar wilde",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}
