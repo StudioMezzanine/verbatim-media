@@ -1,0 +1,49 @@
+{
+  "post_id": "20261207-11",
+  "date": "2026-12-07",
+  "time": "20:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "disinterested",
+  "part_of_speech": "adjective",
+  "pronunciation": "",
+  "definition": "Impartial because personal advantage is not involved.",
+  "book": "A Christmas Carol in Prose",
+  "author": "Charles Dickens",
+  "year": "1843",
+  "quote": "Well, I am the most disinterested among you, after all,\" said the first speaker, \"for I never wear black gloves, and I never eat lunch.",
+  "quote_source": "Project Gutenberg #46, about 76% through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "#vocabulary"
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "Disinterested doesn't mean what you think #shorts",
+    "tags": [
+      "disinterested",
+      "vocabulary",
+      "a christmas carol in prose",
+      "charles dickens",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

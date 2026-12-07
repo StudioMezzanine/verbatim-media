@@ -1,0 +1,49 @@
+{
+  "post_id": "20261207-03",
+  "date": "2026-12-07",
+  "time": "12:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "incredulous",
+  "part_of_speech": "adjective",
+  "pronunciation": "",
+  "definition": "Unwilling to believe something because it seems unlikely or impossible.",
+  "book": "Pride and Prejudice",
+  "author": "Jane Austen",
+  "year": "1813",
+  "quote": "Though suspicion was very far from Miss Bennet’s general habits, she was absolutely incredulous here.",
+  "quote_source": "Project Gutenberg #1342, about 96% through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "#vocabulary"
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "Incredulous doesn't mean what you think #shorts",
+    "tags": [
+      "incredulous",
+      "vocabulary",
+      "pride and prejudice",
+      "jane austen",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}
