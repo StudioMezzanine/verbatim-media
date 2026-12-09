@@ -1,0 +1,49 @@
+{
+  "post_id": "20261211-11",
+  "date": "2026-12-11",
+  "time": "20:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-knowledge",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "London cab drivers grow their brains. #vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "London cab drivers grow their brains."
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "London cab drivers grow their brains. #vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "London cab drivers grow their brains. #shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "London cabbies grow their brains #shorts",
+    "tags": [
+      "the knowledge",
+      "london taxi",
+      "brain",
+      "vocabulary",
+      "words"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

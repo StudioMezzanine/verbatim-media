@@ -1,0 +1,49 @@
+{
+  "post_id": "20261212-11",
+  "date": "2026-12-12",
+  "time": "20:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-happy-accident",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "In 1754, a man invented a word in a letter. #vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "In 1754, a man invented a word in a letter."
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "In 1754, a man invented a word in a letter. #vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "In 1754, a man invented a word in a letter. #shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "The word invented in a letter #shorts",
+    "tags": [
+      "serendipity",
+      "horace walpole",
+      "word origins",
+      "vocabulary",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

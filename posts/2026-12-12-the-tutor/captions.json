@@ -1,0 +1,49 @@
+{
+  "post_id": "20261212-03",
+  "date": "2026-12-12",
+  "time": "12:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-tutor",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "A bird raised alone sings the wrong song. #vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "A bird raised alone sings the wrong song."
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "A bird raised alone sings the wrong song. #vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "A bird raised alone sings the wrong song. #shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "Why lonely birds sing wrong #shorts",
+    "tags": [
+      "zebra finch",
+      "birdsong",
+      "learning",
+      "vocabulary",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}
