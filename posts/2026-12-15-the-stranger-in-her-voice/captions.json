@@ -1,0 +1,49 @@
+{
+  "post_id": "20261215-03",
+  "date": "2026-12-15",
+  "time": "12:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-stranger-in-her-voice",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "She went to sleep with a migraine and woke up with a new accent. #vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "She went to sleep with a migraine and woke up with a new accent."
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "She went to sleep with a migraine and woke up with a new accent. #vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "She went to sleep with a migraine and woke up with a new accent. #shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "She woke up with a different accent #shorts",
+    "tags": [
+      "foreign accent syndrome",
+      "accent",
+      "voice",
+      "vocabulary",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

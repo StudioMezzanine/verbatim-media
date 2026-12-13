@@ -1,0 +1,49 @@
+{
+  "post_id": "20261218-03",
+  "date": "2026-12-18",
+  "time": "12:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-harmless-drudge",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "Forty scholars took forty years. One man said he’d do it in three. #vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "Forty scholars took forty years. One man said he’d do it in three."
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "Forty scholars took forty years. One man said he’d do it in three. #vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "Forty scholars took forty years. One man said he’d do it in three. #shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "One man vs forty scholars #shorts",
+    "tags": [
+      "samuel johnson",
+      "dictionary",
+      "english language",
+      "vocabulary",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

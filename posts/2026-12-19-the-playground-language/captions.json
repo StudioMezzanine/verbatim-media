@@ -1,0 +1,49 @@
+{
+  "post_id": "20261219-03",
+  "date": "2026-12-19",
+  "time": "12:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-playground-language",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "In Nicaragua, a group of children invented a brand new language. #vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "In Nicaragua, a group of children invented a brand new language."
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "In Nicaragua, a group of children invented a brand new language. #vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "In Nicaragua, a group of children invented a brand new language. #shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "Children who invented a language #shorts",
+    "tags": [
+      "nicaraguan sign language",
+      "language",
+      "deaf culture",
+      "vocabulary",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

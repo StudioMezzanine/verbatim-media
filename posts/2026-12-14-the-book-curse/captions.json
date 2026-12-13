@@ -1,0 +1,49 @@
+{
+  "post_id": "20261214-11",
+  "date": "2026-12-14",
+  "time": "20:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-book-curse",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "Medieval monks wrote curses into their books. #vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "Medieval monks wrote curses into their books."
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "Medieval monks wrote curses into their books. #vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "Medieval monks wrote curses into their books. #shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "Monks put curses in their books #shorts",
+    "tags": [
+      "book curses",
+      "medieval",
+      "manuscripts",
+      "vocabulary",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

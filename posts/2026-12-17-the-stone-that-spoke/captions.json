@@ -1,0 +1,49 @@
+{
+  "post_id": "20261217-11",
+  "date": "2026-12-17",
+  "time": "20:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-stone-that-spoke",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "For over a thousand years, nobody could read hieroglyphs. #vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "For over a thousand years, nobody could read hieroglyphs."
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "For over a thousand years, nobody could read hieroglyphs. #vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "For over a thousand years, nobody could read hieroglyphs. #shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "The man who cracked hieroglyphs #shorts",
+    "tags": [
+      "rosetta stone",
+      "champollion",
+      "hieroglyphs",
+      "vocabulary",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

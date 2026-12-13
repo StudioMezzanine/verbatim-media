@@ -1,0 +1,49 @@
+{
+  "post_id": "20261219-11",
+  "date": "2026-12-19",
+  "time": "20:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-word-that-wasnt",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "For years, a famous dictionary printed a word that didn’t exist. #vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "For years, a famous dictionary printed a word that didn’t exist."
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "For years, a famous dictionary printed a word that didn’t exist. #vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "For years, a famous dictionary printed a word that didn’t exist. #shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "The fake word in the dictionary #shorts",
+    "tags": [
+      "dord",
+      "ghost word",
+      "dictionary",
+      "vocabulary",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

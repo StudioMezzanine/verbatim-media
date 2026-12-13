@@ -1,0 +1,49 @@
+{
+  "post_id": "20261214-03",
+  "date": "2026-12-14",
+  "time": "12:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-man-who-couldnt-forget",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "A man who remembered everything, and why it didn’t help. #vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "A man who remembered everything, and why it didn’t help."
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "A man who remembered everything, and why it didn’t help. #vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "A man who remembered everything, and why it didn’t help. #shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "The man who could not forget #shorts",
+    "tags": [
+      "shereshevsky",
+      "memory",
+      "luria",
+      "vocabulary",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

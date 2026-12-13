@@ -1,0 +1,49 @@
+{
+  "post_id": "20261215-11",
+  "date": "2026-12-15",
+  "time": "20:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-forbidden-experiment",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "An emperor ordered that no one speak to a group of babies. #vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "An emperor ordered that no one speak to a group of babies."
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "An emperor ordered that no one speak to a group of babies. #vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "An emperor ordered that no one speak to a group of babies. #shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "The emperor who banned talking to babies #shorts",
+    "tags": [
+      "frederick ii",
+      "language experiment",
+      "history",
+      "vocabulary",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}
