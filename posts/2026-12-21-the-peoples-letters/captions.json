@@ -1,0 +1,49 @@
+{
+  "post_id": "20261221-03",
+  "date": "2026-12-21",
+  "time": "12:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-peoples-letters",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "A king invented an alphabet, and his own scholars objected. #vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "A king invented an alphabet, and his own scholars objected."
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "A king invented an alphabet, and his own scholars objected. #vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "A king invented an alphabet, and his own scholars objected. #shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "The king who invented an alphabet #shorts",
+    "tags": [
+      "hangul",
+      "king sejong",
+      "alphabet",
+      "vocabulary",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

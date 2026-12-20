@@ -1,0 +1,49 @@
+{
+  "post_id": "20261222-11",
+  "date": "2026-12-22",
+  "time": "20:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-family-shakespeare",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "He cut the rude bits out of Shakespeare, and his name became a word for it. #vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "He cut the rude bits out of Shakespeare, and his name became a word for it."
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "He cut the rude bits out of Shakespeare, and his name became a word for it. #vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "He cut the rude bits out of Shakespeare, and his name became a word for it. #shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "The man who cut the rude bits out of Shakespeare #shorts",
+    "tags": [
+      "bowdlerise",
+      "shakespeare",
+      "word origins",
+      "vocabulary",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

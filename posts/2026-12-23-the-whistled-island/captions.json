@@ -1,0 +1,49 @@
+{
+  "post_id": "20261223-03",
+  "date": "2026-12-23",
+  "time": "12:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-whistled-island",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "On one island, people still talk by whistling. #vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "On one island, people still talk by whistling."
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "On one island, people still talk by whistling. #vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "On one island, people still talk by whistling. #shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "The island where people talk by whistling #shorts",
+    "tags": [
+      "silbo gomero",
+      "la gomera",
+      "whistled language",
+      "vocabulary",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

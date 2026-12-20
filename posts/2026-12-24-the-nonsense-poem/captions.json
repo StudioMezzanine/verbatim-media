@@ -1,0 +1,49 @@
+{
+  "post_id": "20261224-11",
+  "date": "2026-12-24",
+  "time": "20:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-nonsense-poem",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "Lewis Carroll made up words for a nonsense poem. Now they’re in the dictionary. #vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "Lewis Carroll made up words for a nonsense poem. Now they’re in the dictionary."
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "Lewis Carroll made up words for a nonsense poem. Now they’re in the dictionary. #vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "Lewis Carroll made up words for a nonsense poem. Now they’re in the dictionary. #shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "Lewis Carroll made up words that are now real #shorts",
+    "tags": [
+      "lewis carroll",
+      "jabberwocky",
+      "word origins",
+      "vocabulary",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}
