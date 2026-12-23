@@ -26,5 +26,18 @@
     ],
     "text": "#vocabulary #wordoftheday #books #boswellslifeofjohnson",
     "alt": "Verbatim: 4 words you’ll meet in Boswell's Life of Johnson."
+  },
+  "facebook": {
+    "media": [
+      "slide1.jpg",
+      "slide2.jpg",
+      "slide3.jpg",
+      "slide4.jpg",
+      "slide5.jpg",
+      "slide6.jpg"
+    ],
+    "text": "#vocabulary #wordoftheday #booklovers #boswellslifeofjohnson",
+    "alt": "Verbatim: 4 words you’ll meet in Boswell's Life of Johnson.",
+    "type": "POST"
   }
 }

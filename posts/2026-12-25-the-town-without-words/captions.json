@@ -1,0 +1,57 @@
+{
+  "post_id": "20261225-11",
+  "date": "2026-12-25",
+  "time": "20:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-town-without-words",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "imagine every word your town stopped using simply disappeared"
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "facebook": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #booklovers #classicliterature",
+    "type": "REEL",
+    "title": "imagine every word your town stopped using simply disappeared"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "The town that ran out of words #shorts",
+    "tags": [
+      "vocabulary",
+      "words",
+      "story",
+      "books",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "post_id": "20261226-03",
+  "date": "2026-12-26",
+  "time": "12:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-word-thief",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "someone has been stealing words off the billboards at night"
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "facebook": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #booklovers #classicliterature",
+    "type": "REEL",
+    "title": "someone has been stealing words off the billboards at night"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "Someone is stealing words #shorts",
+    "tags": [
+      "vocabulary",
+      "words",
+      "mystery",
+      "story",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

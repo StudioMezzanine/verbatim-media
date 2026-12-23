@@ -1,0 +1,57 @@
+{
+  "post_id": "20261223-11",
+  "date": "2026-12-23",
+  "time": "20:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-unreadable-book",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "there’s a 600-year-old book that nobody on earth can read"
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "facebook": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #booklovers #classicliterature",
+    "type": "REEL",
+    "title": "there’s a 600-year-old book that nobody on earth can read"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "The 600-year-old book nobody can read #shorts",
+    "tags": [
+      "voynich manuscript",
+      "mystery",
+      "codebreaking",
+      "vocabulary",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "post_id": "20261225-03",
+  "date": "2026-12-25",
+  "time": "12:00",
+  "timezone": "Europe/London",
+  "platform": "TikTok + Instagram Reels",
+  "word": "the-word-toll",
+  "part_of_speech": "",
+  "pronunciation": "",
+  "definition": "",
+  "book": "",
+  "author": "",
+  "year": "",
+  "quote": "",
+  "quote_source": ",  through",
+  "example_sentence": "",
+  "app_link": "https://apps.apple.com/app/id6769495422",
+  "tiktok": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #booktok #classicliterature",
+    "title": "imagine a library where the entry fee is one word you’ve never said"
+  },
+  "instagram": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #bookstagram #classicliterature",
+    "type": "REEL"
+  },
+  "facebook": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#vocabulary #wordoftheday #booklovers #classicliterature",
+    "type": "REEL",
+    "title": "imagine a library where the entry fee is one word you’ve never said"
+  },
+  "youtube": {
+    "media": [
+      "story.mp4"
+    ],
+    "text": "#shorts #vocabulary #classicliterature",
+    "type": "short",
+    "title": "The library that charges one word to get in #shorts",
+    "tags": [
+      "vocabulary",
+      "library",
+      "words",
+      "books",
+      "classic literature"
+    ],
+    "category": "EDUCATION",
+    "madeForKids": false
+  }
+}

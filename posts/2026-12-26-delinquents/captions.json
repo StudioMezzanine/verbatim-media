@@ -26,5 +26,18 @@
     ],
     "text": "#vocabulary #wordoftheday #books #lesmiserables",
     "alt": "Verbatim: Seen the musical, skipped the book? 4 words from Les Misérables."
+  },
+  "facebook": {
+    "media": [
+      "slide1.jpg",
+      "slide2.jpg",
+      "slide3.jpg",
+      "slide4.jpg",
+      "slide5.jpg",
+      "slide6.jpg"
+    ],
+    "text": "#vocabulary #wordoftheday #booklovers #lesmiserables",
+    "alt": "Verbatim: Seen the musical, skipped the book? 4 words from Les Misérables.",
+    "type": "POST"
   }
 }

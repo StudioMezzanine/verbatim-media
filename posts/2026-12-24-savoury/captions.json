@@ -26,5 +26,18 @@
     ],
     "text": "#vocabulary #wordoftheday #books #returnofsherlockholmes",
     "alt": "Verbatim: Only know Holmes from the screen? 4 words from The Return of Sherlock Holmes."
+  },
+  "facebook": {
+    "media": [
+      "slide1.jpg",
+      "slide2.jpg",
+      "slide3.jpg",
+      "slide4.jpg",
+      "slide5.jpg",
+      "slide6.jpg"
+    ],
+    "text": "#vocabulary #wordoftheday #booklovers #returnofsherlockholmes",
+    "alt": "Verbatim: Only know Holmes from the screen? 4 words from The Return of Sherlock Holmes.",
+    "type": "POST"
   }
 }

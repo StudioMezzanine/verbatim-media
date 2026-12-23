@@ -26,5 +26,18 @@
     ],
     "text": "#vocabulary #wordoftheday #books #whitefang",
     "alt": "Verbatim: 4 words you’ll meet in White Fang."
+  },
+  "facebook": {
+    "media": [
+      "slide1.jpg",
+      "slide2.jpg",
+      "slide3.jpg",
+      "slide4.jpg",
+      "slide5.jpg",
+      "slide6.jpg"
+    ],
+    "text": "#vocabulary #wordoftheday #booklovers #whitefang",
+    "alt": "Verbatim: 4 words you’ll meet in White Fang.",
+    "type": "POST"
   }
 }

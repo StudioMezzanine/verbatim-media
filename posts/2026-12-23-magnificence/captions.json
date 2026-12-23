@@ -26,5 +26,18 @@
     ],
     "text": "#vocabulary #wordoftheday #books #notredamedeparis",
     "alt": "Verbatim: Know the hunchback but never read the book? 4 words from Notre-Dame de Paris."
+  },
+  "facebook": {
+    "media": [
+      "slide1.jpg",
+      "slide2.jpg",
+      "slide3.jpg",
+      "slide4.jpg",
+      "slide5.jpg",
+      "slide6.jpg"
+    ],
+    "text": "#vocabulary #wordoftheday #booklovers #notredamedeparis",
+    "alt": "Verbatim: Know the hunchback but never read the book? 4 words from Notre-Dame de Paris.",
+    "type": "POST"
   }
 }
